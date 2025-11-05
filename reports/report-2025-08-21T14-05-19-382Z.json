@@ -1,0 +1,46 @@
+{
+  "totalTasks": 432,
+  "bugCount": 105,
+  "mttrDays": null,
+  "weeklyCounts": {
+    "Week 1": 16,
+    "Week 2": 39,
+    "Week 3": 23,
+    "Week 4": 38,
+    "Week 5": 35,
+    "Week 6": 29,
+    "Week 7": 20,
+    "Week 8": 21,
+    "Week 9": 42,
+    "Week 10": 26,
+    "Week 11": 20,
+    "Week 12": 24,
+    "Week 13": 34,
+    "Week 14": 27,
+    "Week 15": 21,
+    "Week 16": 17
+  },
+  "bugStatesCount": {
+    "In Progress": 1,
+    "Todo": 8,
+    "In Review": 1,
+    "Ready to Test": 1,
+    "Done": 80,
+    "Backlog": 5,
+    "Blocked": 2,
+    "Canceled": 6,
+    "Duplicate": 1
+  },
+  "allStatesCount": {
+    "Done": 333,
+    "Backlog": 28,
+    "Ready to Test": 15,
+    "Canceled": 18,
+    "Duplicate": 5,
+    "Paused": 4,
+    "Todo": 15,
+    "Blocked": 2,
+    "In Review": 9,
+    "In Progress": 3
+  }
+}

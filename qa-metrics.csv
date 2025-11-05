@@ -1,0 +1,51 @@
+Title,State,Created At
+Review and fix dev before merge,In Review,2025-08-12 14:29
+Change the green color for all app,Backlog,2025-08-12 13:35
+Sales call duration is innacurate,Backlog,2025-08-12 01:07
+Add timeout for Retreaver call pickup webhook and fallback to Call CTA button,In Review,2025-08-11 21:10
+Review tracking plan,Todo,2025-08-11 20:20
+[draft] Call reached max duration experience,Todo,2025-08-11 20:06
+Investigate if we should remove empty string option for required questions,In Review,2025-08-11 20:00
+Inline Mode: Add content after call is ended,Todo,2025-08-11 19:53
+Investigate: buyer number is shown,In Progress,2025-08-11 19:51
+Transfer to sales call is always in cta state,In Review,2025-08-08 15:33
+Call CTA button interferes with mic mute button,In Review,2025-08-08 00:21
+Reconnect with agent button should trigger call,Todo,2025-08-07 23:31
+Publisher key & ID should be configurable by agent,In Review,2025-08-07 21:30
+[optional] Flexible sales call connection,Backlog,2025-08-07 21:05
+"Change ""Employer-sponsored"" to ""Employer"" in answers",Done,2025-08-07 20:03
+Set max video duration to 1min in development environments,In Review,2025-08-07 19:47
+Environment Configuration & Deployment,Backlog,2025-08-07 14:17
+Database Seed Scripts,Backlog,2025-08-07 14:16
+Agent Editor Form,Backlog,2025-08-07 14:16
+Agent List Page,Backlog,2025-08-07 14:15
+Authentication UI,Backlog,2025-08-07 14:15
+Next.js Project Setup,Backlog,2025-08-07 14:15
+API Endpoints Implementation,Backlog,2025-08-07 14:15
+Runtime Configuration Loading,Backlog,2025-08-07 14:14
+Agent Config Caching,Backlog,2025-08-07 14:14
+Agent Management Service,Backlog,2025-08-07 14:14
+Authentication Module,Backlog,2025-08-07 14:13
+Database Schema Setup,Backlog,2025-08-07 14:13
+Prepare tasks for Admin v0,In Review,2025-08-06 16:51
+No transfering to the call (Safari),Backlog,2025-08-06 14:20
+"Incorrect UI after clicking on the ""Collapse"" button (mobile, Safari/Chrome)",In Review,2025-08-06 11:32
+Allow whitelisting multiple domains for CORS,In Review,2025-08-05 20:57
+No returning to the chat after the refresh (text based chat),In Review,2025-08-05 14:12
+400 error is displayed in the text based chat when session is ended,In Review,2025-08-05 14:06
+Make the mute button twice bigger,In Review,2025-08-04 19:53
+Configuration flexibility,In Review,2025-08-04 16:59
+Default widget is displayed when disabling micro during conversation,Done,2025-08-01 15:07
+"Incorrect behavior of AI after clicking on the ""Join"" button (mobile)",In Review,2025-08-01 12:22
+Incorrect widget UI if stay on the page for 2 minutes after the session ends,In Review,2025-08-01 12:21
+Call is ended after starting,Done,2025-08-01 12:15
+Mute during AI talks from very beginning,In Review,2025-07-31 20:07
+Create natural unguided demo agent,Done,2025-07-31 19:17
+Add intermediate step after clicking connect/talk now,In Review,2025-07-31 19:16
+No call to agent if user is not on Medicare and has no income of 40000$,In Review,2025-07-31 18:54
+No transfering to the call,Done,2025-07-31 17:43
+AI can't hear you and no sound after the refresh,Done,2025-07-31 16:28
+Make the subtitle container smaller for larger screen,In Review,2025-07-31 16:03
+"New session is started in the text-based chat after closing the chat and clicking on the ""Continue"" button after",In Review,2025-07-31 14:16
+AI is broken and asks incorrect questions,Done,2025-07-31 12:03
+No way to answer the question when micro access is not allowed (Inline mode),In Review,2025-07-30 16:13

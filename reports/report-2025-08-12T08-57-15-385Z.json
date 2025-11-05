@@ -1,0 +1,31 @@
+{
+  "totalIssues": 401,
+  "openIssues": 106,
+  "closedIssues": 295,
+  "bugCount": 0,
+  "severityCounts": {},
+  "mttrDays": 12.4,
+  "prodBugs": 0,
+  "escapeRate": 0,
+  "testsTotal": 0,
+  "testsAutomated": 0,
+  "pctAutomated": 0,
+  "weeklyCreated": {
+    "2025-W33": 7,
+    "2025-W32": 27,
+    "2025-W31": 34,
+    "2025-W30": 24,
+    "2025-W29": 21,
+    "2025-W28": 25,
+    "2025-W27": 42,
+    "2025-W26": 21,
+    "2025-W25": 22,
+    "2025-W24": 27,
+    "2025-W23": 36,
+    "2025-W22": 38,
+    "2025-W21": 30,
+    "2025-W20": 31,
+    "2025-W19": 16
+  },
+  "readinessScore": 80
+}

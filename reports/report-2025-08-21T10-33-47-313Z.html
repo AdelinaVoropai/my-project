@@ -1,0 +1,98 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8" />
+<title>QA Metrics Report</title>
+<style>
+  body { font-family: Arial, Helvetica, sans-serif; padding: 20px; background: #fafafa; color: #333; }
+  h1, h2, h3 { color: #222; }
+  .card {
+    border-radius: 8px;
+    padding: 20px;
+    margin: 15px 0;
+    background: #fff;
+    box-shadow: 0 0 10px rgba(0,0,0,0.05);
+  }
+  canvas {
+    max-width: 100%;
+    width: 350px !important;
+    height: 350px !important;
+    display: block;
+    margin: 0 auto;
+  }
+</style>
+</head>
+<body>
+  <h1>QA Metrics Report</h1>
+  <p>Generated at: 2025-08-21T10:33:47.324Z</p>
+
+  <div class="card">
+    <h2>Summary</h2>
+    <p><strong>Total tasks:</strong> 432</p>
+    <p><strong>Bug count:</strong> 105</p>
+    <p><strong>Mean time to resolve (MTTR):</strong> 13.29 days</p>
+  </div>
+
+  <div class="card">
+    <h2>Task Status Distribution</h2>
+    <canvas id="allStatesChart"></canvas>
+    <script type="application/json" id="allStatesData">{"Done":333,"Backlog":28,"Ready to Test":14,"Canceled":18,"Duplicate":5,"Paused":4,"Todo":17,"Blocked":2,"In Review":7,"In Progress":4}</script>
+  </div>
+
+  <div class="card">
+    <h2>Bug Status Distribution </h2>
+    <canvas id="bugStatesChart"></canvas>
+    <script type="application/json" id="bugStatesData">{"In Progress":1,"Todo":9,"Ready to Test":1,"Done":80,"Backlog":5,"Blocked":2,"Canceled":6,"Duplicate":1}</script>
+  </div>
+
+  <div class="card">
+    <h2>Tasks Created Per Week</h2>
+    <canvas id="weeklyChart"></canvas>
+    <script type="application/json" id="weeklyData">{"Week 1":16,"Week 2":39,"Week 3":23,"Week 4":38,"Week 5":35,"Week 6":29,"Week 7":20,"Week 8":21,"Week 9":42,"Week 10":26,"Week 11":20,"Week 12":24,"Week 13":34,"Week 14":27,"Week 15":21,"Week 16":17}</script>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <script>
+    function renderPieChart(ctx, labels, data, colors) {
+      return new Chart(ctx, {
+        type: 'doughnut',
+        data: { labels: labels, datasets: [{ data: data, backgroundColor: colors, borderWidth: 1 }] },
+        options: {
+          responsive: true,
+          maintainAspectRatio: true,
+          aspectRatio: 1,
+          cutout: '40%',
+          plugins: {
+            legend: { position: 'bottom' },
+            tooltip: { enabled: true },
+          },
+        },
+      });
+    }
+
+    function renderBarChart(ctx, labels, data, color) {
+      return new Chart(ctx, {
+        type: 'bar',
+        data: { labels: labels, datasets: [{ label: 'Issues created', data: data, backgroundColor: color }] },
+        options: { responsive: true, maintainAspectRatio: false, scales: { y: { beginAtZero: true, precision: 0 } }, plugins: { legend: { display: false }, tooltip: { enabled: true } } },
+      });
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      const allStates = JSON.parse(document.getElementById('allStatesData').textContent);
+      const bugStates = JSON.parse(document.getElementById('bugStatesData').textContent);
+      const weeklyCounts = JSON.parse(document.getElementById('weeklyData').textContent);
+
+      const colors = ['#3498db','#e74c3c','#f39c12','#2ecc71','#9b59b6','#34495e','#e67e22','#1abc9c','#d35400','#27ae60'];
+
+      renderPieChart(document.getElementById('allStatesChart').getContext('2d'), Object.keys(allStates), Object.values(allStates), colors);
+      renderPieChart(document.getElementById('bugStatesChart').getContext('2d'), Object.keys(bugStates), Object.values(bugStates), colors);
+
+      const sortedWeeks = Object.keys(weeklyCounts).sort((a,b) => parseInt(a.split(' ')[1]) - parseInt(b.split(' ')[1]));
+      const weekCountsSorted = sortedWeeks.map(w => weeklyCounts[w]);
+      renderBarChart(document.getElementById('weeklyChart').getContext('2d'), sortedWeeks, weekCountsSorted, '#2980b9');
+    });
+  </script>
+</body>
+</html>

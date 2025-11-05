@@ -1,0 +1,27 @@
+Title,State,Created At
+No transfering to the call (Safari),Backlog,2025-08-06
+"Incorrect UI after clicking on the ""Collapse"" button (mobile, Safari/Chrome)",In Review,2025-08-06
+No returning to the chat after the refresh (text based chat),In Review,2025-08-05
+400 error is displayed in the text based chat when session is ended,In Review,2025-08-05
+Default widget is displayed when disabling micro during conversation,Done,2025-08-01
+No auto reconnection after the page refresh during the queue,In Review,2025-07-30
+Incorrect UI after returning back to the call in the queue,Done,2025-07-30
+"AI is blurred when during the queue click on the ""Exit call"" button",In Review,2025-07-30
+Nothing happened after clicking on the cta btn with the phone number,Done,2025-07-28
+Incorrect phrase after skipping the first answer,Done,2025-07-24
+No call to agent,Done,2025-07-23
+Subtitles are broken on a phone,Done,2025-07-23
+Incorrect behavior of AI when user is not on Medicare,Backlog,2025-07-23
+"Subtitles are jumping (mobile, Safari)",Done,2025-07-17
+AI always asking the previous answered question after the refresh,In Review,2025-07-17
+"""Undefined"" is displayed after starting a call 3 times one by one",Done,2025-07-17
+The second call is occured after first call is rejected,Done,2025-07-14
+User's message is disappeared after 1 min when call ended,Done,2025-07-11
+Incorrect view when collapsing a call and returning after a session freezing,Done,2025-07-11
+UI issues (End of call) (Finalization design),In Review,2025-07-09
+Incorrect behavior after the call is ended but when the user didn't rate the call,Done,2025-07-08
+Incorrect AI answers for the first session per day,Done,2025-07-08
+Auto zooming and UI issues when opening app from the Facebook,Done,2025-07-07
+AI reapeated a question when the session was finished,Done,2025-07-01
+Incorrect question when returning back to the session after exit,Done,2025-06-30
+400 error is displayed during texting with AI,Canceled,2025-06-23
